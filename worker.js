@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 const missatgesCO2 = [
     "El CO₂ és un dels principals gasos d'efecte hivernacle.",
     "L'activitat humana ha incrementat els nivells de CO₂.",
@@ -14,7 +14,7 @@ setInterval(() => {
         index++;
     }
 }, 3000);
-=======
+
 
 /* ==========================================================================
            API 6: WEB WORKER (Segon pla)
@@ -53,4 +53,4 @@ self.onmessage = function(e) {
 
     self.postMessage(dadesImatge);
 };
->>>>>>> 59dc9f95b80755676dafd37a258be021e11505dc
+
